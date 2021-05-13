@@ -37,6 +37,7 @@ If your application contains Unisys WFL source code and you want to view these o
 
 Use Cases of Extension:
 - Function Point Counting
+- Application Discovery
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
