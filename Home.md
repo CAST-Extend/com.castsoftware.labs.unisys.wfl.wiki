@@ -167,7 +167,7 @@ none
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-- none
+- WFL to Algol and WFL to cobol linking will be covered in next version of extension.
 
 <a name="rn"></a>
 # Release Notes
