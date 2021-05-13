@@ -124,7 +124,7 @@ See messages prefixed by [com.castsoftware.labs.unisys.wfl]
 The following objects will be displayed in CAST Enlighten.
 
 |Object ID   |Object Type   | Description |  
-| ------------- | ----------------- | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 |4300006|WFLJobDefinition|WFL Source file Definition|
 |4300007|WFLJob|WFL Job|
 |4300008|WFLDATA|WFL Data|
