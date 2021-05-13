@@ -123,13 +123,17 @@ See messages prefixed by [com.castsoftware.labs.unisys.wfl]
 
 The following objects will be displayed in CAST Enlighten.
 
-|Object Type   | Description |  
+|Object ID   |Object Type   | Description |  
 | ------------- | ----------------- | 
-| wfldb schema| wfl db schema| 
-| wfldb set| wfl db set| 
-| wfldb record| wfl db record| 
-| wfldb area| wfl db area| 
-| wfldb sub schema| wfl db sub schema| 
+|4300006|WFLJobDefinition|WFL Source file Definition|
+|4300007|WFLJob|WFL Job|
+|4300008|WFLDATA|WFL Data|
+|4300009|WFLFile|WFL File|
+|4300010|WFLProcess|WFL Process|
+|4300011|WFLSubroutine|WFL Subroutine|
+|4300012|WFLLabel|WFL Label|
+|4300013|WFLRunProcess|WFL Run Process|
+|4300014|WFLDatabase|WFL Database Process|
 
 
 This translates to the following in CAST Enlighten: 
@@ -138,16 +142,12 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| accessLink| wfldb_set  | wfldb_area  |
-| callLink| wfldb_set  | wfldb_record  |
-| accessLink| Cobol  | wfldb_record  | BIND DML Verb
-| callLink| Cobol  | wfldb_record  | COnnect DML Verb
-| useDeleteLink| Cobol  | wfldb_record  | DisCOnnect,Erase DML Verb
-|accessLink |Cobol | wfldb_schema | Extract DML Verb
-|accessReadLink | Cobol | wfldb_record| FIND,OBTAIN DML Verb
-|accessReadLink | Cobol | wfldb_area| Read DML Verb
-|accessWriteLink| Cobol | wfldb_area| Store, Write DML Verb
-
+|accessLink|WFLJob,WFLProcess,WFLSubroutine,WFLLabel,WFLRunProcess|WFL Data|
+|accessLink|WFLJob,WFLProcess,WFLSubroutine,WFLLabel,WFLRunProcess|WFL File|
+|callLink|WFLJob,WFLSubroutine,WFLLabel|WFLRunProcess|
+|callLink|WFLJob,WFLSubroutine,WFLLabel|WFLProcess|
+|callLink|WFLJob,WFLSubroutine,WFLLabel|WFLLabel|
+|accessLink|WFLJob,WFLProcess,WFLSubroutine,WFLLabel,WFLRunProcess|WFLDatabase|
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
@@ -157,7 +157,6 @@ This translates to the following in CAST Enlighten: 
 <a name="rules"></a>
 ## List of quality rules
 none
-
 
 <a name="knownIssues"></a>
 # Known issues
