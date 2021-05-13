@@ -151,7 +151,7 @@ This translates to the following in CAST Enlighten: 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![Language Links](https://github.com/CAST-Extend/com.castsoftware.labs.wfl.db/blob/master/Flow.JPG)
+![Language Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.unisys.wfl/main/Complete_WFL_FlowJPG.JPG)
 
 
 <a name="rules"></a>
