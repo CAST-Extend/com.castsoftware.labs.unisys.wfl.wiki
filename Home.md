@@ -113,8 +113,6 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 1. Read the UA log
 See messages prefixed by [com.castsoftware.labs.unisys.wfl]
 
-2. Read the ApplicationExtensions log and ensure there are no errors. check the "Number of Links Created :" message.
-
 
 <a name="expect"></a>
 # What results can you expect?
