@@ -27,6 +27,8 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This is an Technology Extension for Unisys WFL Language.
+Technical Documentation of Unisys WFL:
+https://public.support.unisys.com/aseries/docs/clearpath-mcp-18.0/86001047-516/index.html
 
 Extension is Compatible with AIP Console.
 
